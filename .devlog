@@ -1,1 +1,2 @@
 2026-05-01T10:08:19+07:00 - feat(mcq): verify aggregation logic for Part 1 questions
+2026-05-01T14:50:05+07:00 - fix(mcq): handle null category values in summary stats
