@@ -27,3 +27,4 @@
 2026-05-25T23:14:04+07:00 - chore: pin data science library versions in requirements.txt
 2026-05-26T12:17:03+07:00 - fix(eda): standardize currency formatting on revenue charts
 2026-05-03T09:39:14+07:00 - feat(forecast): benchmark LightGBM vs XGBoost on validation split
+2026-05-03T09:57:08+07:00 - fix(forecast): prevent data leakage in time-series cross-validation
