@@ -3,3 +3,4 @@
 2026-05-01T15:07:46+07:00 - feat(eda): add regional sales distribution plots
 2026-05-05T14:29:56+07:00 - feat(eda): analyze seasonal revenue spikes and outlier transactions
 2026-05-06T10:51:57+07:00 - refactor(eda): clean up feature correlation heatmap notebook cells
+2026-05-07T15:00:40+07:00 - feat(forecast): add lag and rolling window features for Part 3
