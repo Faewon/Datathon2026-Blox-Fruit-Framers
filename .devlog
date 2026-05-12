@@ -7,3 +7,4 @@
 2026-05-09T23:00:53+07:00 - feat(forecast): benchmark LightGBM vs XGBoost on validation split
 2026-05-11T10:24:12+07:00 - fix(forecast): prevent data leakage in time-series cross-validation
 2026-05-12T12:20:04+07:00 - chore(forecast): tune learning rate and tree depth hyperparameters
+2026-05-12T12:36:54+07:00 - docs(report): summarize key EDA findings and forecasting metrics
