@@ -6,3 +6,4 @@
 2026-05-07T15:00:40+07:00 - feat(forecast): add lag and rolling window features for Part 3
 2026-05-09T23:00:53+07:00 - feat(forecast): benchmark LightGBM vs XGBoost on validation split
 2026-05-11T10:24:12+07:00 - fix(forecast): prevent data leakage in time-series cross-validation
+2026-05-12T12:20:04+07:00 - chore(forecast): tune learning rate and tree depth hyperparameters
