@@ -42,3 +42,4 @@
 2026-05-16T14:07:46+07:00 - docs(report): refine executive summary and methodology section
 2026-05-16T17:41:16+07:00 - feat(mcq): verify aggregation logic for Part 1 questions
 2026-05-16T18:00:25+07:00 - fix(mcq): handle null category values in summary stats
+2026-05-16T18:42:58+07:00 - feat(eda): add regional sales distribution plots
