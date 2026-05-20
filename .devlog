@@ -16,3 +16,4 @@
 2026-05-19T18:20:08+07:00 - feat(mcq): verify aggregation logic for Part 1 questions
 2026-05-20T10:04:29+07:00 - fix(mcq): handle null category values in summary stats
 2026-05-20T15:24:35+07:00 - feat(eda): add regional sales distribution plots
+2026-05-20T18:32:12+07:00 - feat(eda): analyze seasonal revenue spikes and outlier transactions
