@@ -20,3 +20,4 @@
 2026-05-21T17:50:09+07:00 - refactor(eda): clean up feature correlation heatmap notebook cells
 2026-05-22T23:27:26+07:00 - feat(forecast): add lag and rolling window features for Part 3
 2026-05-23T21:09:50+07:00 - feat(forecast): benchmark LightGBM vs XGBoost on validation split
+2026-05-24T17:18:40+07:00 - fix(forecast): prevent data leakage in time-series cross-validation
