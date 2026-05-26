@@ -25,3 +25,4 @@
 2026-05-25T14:52:40+07:00 - docs(report): summarize key EDA findings and forecasting metrics
 2026-05-25T17:02:12+07:00 - docs: align Part 1-3 notebook links and structure in README
 2026-05-25T23:14:04+07:00 - chore: pin data science library versions in requirements.txt
+2026-05-26T12:17:03+07:00 - fix(eda): standardize currency formatting on revenue charts
