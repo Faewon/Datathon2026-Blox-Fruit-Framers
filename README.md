@@ -1,4 +1,4 @@
-# 🏆 VinTelligent Datathon 2026 — Blox Fruit Farmers
+# VinTelligent Datathon 2026 — Blox Fruit Farmers
 
 This repository contains all solutions from the **Blox Fruit Farmers** team for the **VinTelligent Datathon 2026**, divided into 3 independent parts.
 
