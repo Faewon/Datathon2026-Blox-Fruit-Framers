@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/banner.png?v=5" alt="VinTelligent Datathon 2026 — Retail Analytics & Sales Forecasting Banner" width="100%"/>
+<img src="assets/banner.png?v=6" alt="VinTelligent Datathon 2026 — Retail Analytics & Sales Forecasting Banner" width="100%"/>
 
 # VinTelligent Datathon 2026 — Blox Fruit Farmers
 
